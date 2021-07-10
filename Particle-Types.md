@@ -45,17 +45,17 @@ Only vanilla particles can be used in base Flansmod, as far as I can see. As for
 | blockcrack_itemid_colour (Colour looks like it was never used in MC code) | Y | Y | Y | Y |
 | blockdust_itemid_colour (Colour looks like it was never used in MC code) | Y | Y | Y | Y |
 | ~ | ~ | ~ | ~ | ~ |
-| flansmod.flare | N | Y | Y | Y |
-| flansmod.smoker | N | Y | Y | Y |
-| flansmod.flash | N | Y | Y | Y |
-| flansmod.smokeburst | N | Y | Y | Y |
-| flansmod.bigsmoke | N | Y | Y | Y |
-| flansmod.debris1 | N | Y | Y | Y |
-| flansmod.fmflame | N | N | Y | Y |
-| flansmod.fmtracer | N | N | N | Y |
-| flansmod.fmtracergreen | N | N | N | Y |
-| flansmod.fmtracerred | N | N | N | Y |
-| flansmod.afterburn | N | N | N | Y |
-| flansmod.fmsmoke | N | N | N | Y |
-| flansmod.rocketexhaust | N | N | N | Y |
+| flansmod.flare | **No** | Y | Y | Y |
+| flansmod.smoker | **No** | Y | Y | Y |
+| flansmod.flash | **No** | Y | Y | Y |
+| flansmod.smokeburst | **No** | Y | Y | Y |
+| flansmod.bigsmoke | **No** | Y | Y | Y |
+| flansmod.debris1 | **No** | Y | Y | Y |
+| flansmod.fmflame | **No** | **No** | Y | Y |
+| flansmod.fmtracer | **No** | **No** | **No** | Y |
+| flansmod.fmtracergreen | **No** | **No** | **No** | Y |
+| flansmod.fmtracerred | **No** | **No** | **No** | Y |
+| flansmod.afterburn | **No** | **No** | **No** | Y |
+| flansmod.fmsmoke | **No** | **No** | **No** | Y |
+| flansmod.rocketexhaust | **No** | **No** | **No** | Y |
 

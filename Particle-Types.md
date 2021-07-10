@@ -1,8 +1,9 @@
 Here's a short list of particles that can be used in FM+USE. The other columns show if they can be used in other versions.
 
-Only vanilla particles can be used in base Flansmod, as far as I can see.
-What I refer to as FM+ is FM+ 1.0.5 https://github.com/PrototypeTheta/Flan-s-Mod-Plus
-And FM+U https://github.com/war-monger/Flan-s-Mod-Plus-War_Monger
+Only vanilla particles can be used in base Flansmod, as far as I can see. As for other versions:
+* Early FM+ https://github.com/Demitto/Flan-s-Mod-Plus
+* FM+ 1.0.5 https://github.com/PrototypeTheta/Flan-s-Mod-Plus
+* FM+U https://github.com/war-monger/Flan-s-Mod-Plus-War_Monger
 
 | Shortname | Vanilla | Early FM+ | FM+ 1.0.5 | FM+U |
 |--|--|--|--|--|

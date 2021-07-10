@@ -52,10 +52,10 @@ Only vanilla particles can be used in base Flansmod, as far as I can see. As for
 | flansmod.bigsmoke | **No** | Y | Y | Y |
 | flansmod.debris1 | **No** | Y | Y | Y |
 | flansmod.fmflame | **No** | **No** | Y | Y |
+| flansmod.afterburn | **No** | **No** | Y | Y |
+| flansmod.fmsmoke | **No** | **No** | Y | Y |
+| flansmod.rocketexhaust | **No** | **No** | Y | Y |
 | flansmod.fmtracer | **No** | **No** | **No** | Y |
 | flansmod.fmtracergreen | **No** | **No** | **No** | Y |
 | flansmod.fmtracerred | **No** | **No** | **No** | Y |
-| flansmod.afterburn | **No** | **No** | **No** | Y |
-| flansmod.fmsmoke | **No** | **No** | **No** | Y |
-| flansmod.rocketexhaust | **No** | **No** | **No** | Y |
 

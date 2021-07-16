@@ -4,7 +4,7 @@ There are two ways to specify what the player should collide with.
 
 These features may work in any version of FM+, but certainly FM+1.0.5 and onwards, afaik.
 
-# Simple `FancyCollision false`
+###  Simple: `FancyCollision false` (Default)
 By far the simplest and easiest system to implement is where the vehicle's hitboxes are used as collision boxes. (E.g., you can walk into the side of them, walk over the top of them e.t.c.).
 
 
@@ -18,7 +18,18 @@ For example:
 `HarvestBox [80,80,60] [-40,-10,-30]`
 
 If you want to further use this harvester box, see the config reference [here](https://github.com/Unknown025/Flans-Mod-Plus/blob/Ultimate/ConfigReference.md).
+
 ![](https://i.ibb.co/tcxF8d8/image.png)
 
-# Fancy `FancyCollision true`
+### Fancy: `FancyCollision true`
 
+This system is a bit more tricky to use, but is a lot more powerful.
+To specify what players should collide with, you create glorified shapeboxes. You still need the harvestbox code from the previous system to specify where to look for collisions.
+
+To add a hitbox, you can use one of the following:
+`AddCollisionMesh [posX,posY,posZ] [sizeX,sizeY,sizeZ] [p1X,p1Y,p1Z] .. [p8X,p8Y,p8Z]`
+e.g.
+`AddCollisionMesh [0, 0, 0] [20, 50, 5] [0, -1, 0] [0, 0, 0] [0, 0, 0] [0, 0, 0] [0, -1, 0] [0, 0, 0] [0, 0, 0] [0, 0, 0]`
+
+`AddCollisionMeshRaw posX posY posZ sizeX sizeY sizeZ p1X p1Y p1Z .. p8X p8Y p8Z` is the same, just with all the values in a long line.
+Similarly for the turret, `AddTurretCollisionMesh` and `AddTurretCollisionMeshRaw`.

@@ -1,0 +1,24 @@
+Player collisions in FM+USE allow for walking into, standing on top of, and even "riding" on top of vehicles.
+
+There are two ways to specify what the player should collide with.
+
+These features may work in any version of FM+, but certainly FM+1.0.5 and onwards, afaik.
+
+# Simple `FancyCollision false`
+By far the simplest and easiest system to implement is where the vehicle's hitboxes are used as collision boxes. (E.g., you can walk into the side of them, walk over the top of them e.t.c.).
+
+
+The only modification to your config that is required, is to specify where it should test for collision. The default is nowhere.
+The way to do this, is with a harvester box. Note: This is NOT set using the standard harvester hitbox (it's a duplicate system, aimed at making hitboxes covering the entire vehicle for use with breaking blocks n such). To set this particular hitbox, you need to use the config line:
+`HarvestBox [sizeX,sizeY,sizeZ] [posX,posY,posZ]`
+
+All in TB pixels (16 pixels = 1 block).
+
+For example:
+`HarvestBox [80,80,60] [-40,-10,-30]`
+
+If you want to further use this harvester box, see the config reference [here](https://github.com/Unknown025/Flans-Mod-Plus/blob/Ultimate/ConfigReference.md).
+![](https://i.ibb.co/tcxF8d8/image.png)
+
+# Fancy `FancyCollision true`
+

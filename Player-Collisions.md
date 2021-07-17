@@ -4,7 +4,10 @@ There are two ways to specify what the player should collide with.
 
 These features may work in any version of FM+, but certainly FM+1.0.5 and onwards, afaik.
 
-###  Simple: `FancyCollision false` (Default)
+## 1. The Simplest
+
+This requires `FancyCollision false`, its default value.
+
 By far the simplest and easiest system to implement is where the vehicle's hitboxes are used as collision boxes. (E.g., you can walk into the side of them, walk over the top of them e.t.c.).
 
 
@@ -21,7 +24,9 @@ If you want to further use this harvester box, see the config reference [here](h
 
 ![](https://i.ibb.co/tcxF8d8/image.png)
 
-### Fancy: `FancyCollision true`
+## 2. Fancy method
+
+This requires `FancyCollision true`, its default value.
 
 This system is a bit more tricky to use, but is a lot more powerful.
 To specify what players should collide with, you create glorified shapeboxes. You still need the harvestbox code from the previous system to specify where to look for collisions.
@@ -33,3 +38,7 @@ e.g.
 
 `AddCollisionMeshRaw posX posY posZ sizeX sizeY sizeZ p1X p1Y p1Z .. p8X p8Y p8Z` is the same, just with all the values in a long line.
 Similarly for the turret, `AddTurretCollisionMesh` and `AddTurretCollisionMeshRaw`.
+
+The units here are also pixels, (16px = 1 block).
+
+The player will collide with all six sides of this shapebox (IF they are in the harvester hitbox). In FM+USE, you can see the corners of these shapeboxes in debug mod, as particles.

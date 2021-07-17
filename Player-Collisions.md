@@ -32,12 +32,15 @@ This system is a bit more tricky to use, but is a lot more powerful.
 To specify what players should collide with, you create glorified shapeboxes. You still need the harvestbox code from the previous system to specify where to look for collisions.
 
 To add a hitbox, you can use one of the following:
+
 `AddCollisionMesh [posX,posY,posZ] [sizeX,sizeY,sizeZ] [p1X,p1Y,p1Z] .. [p8X,p8Y,p8Z]`
 e.g.
+
 `AddCollisionMesh [0, 0, 0] [20, 50, 5] [0, -1, 0] [0, 0, 0] [0, 0, 0] [0, 0, 0] [0, -1, 0] [0, 0, 0] [0, 0, 0] [0, 0, 0]`
 
 `AddCollisionMeshRaw posX posY posZ sizeX sizeY sizeZ p1X p1Y p1Z .. p8X p8Y p8Z` is the same, just with all the values in a long line.
-Similarly for the turret, `AddTurretCollisionMesh` and `AddTurretCollisionMeshRaw`.
+
+For the turret, use `AddTurretCollisionMesh` and `AddTurretCollisionMeshRaw`.
 
 The units here are also pixels, (16px = 1 block).
 

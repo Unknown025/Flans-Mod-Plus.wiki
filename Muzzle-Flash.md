@@ -1,9 +1,9 @@
 Wikipedia: `Muzzle flash is the light — both visible and infrared — created by a muzzle blast, which is caused by the sudden release and expansion of high-temperature, high-pressure gases from the muzzle of a firearm during shooting.`
 
-## Model Based
+# Model Based
 This method is more customisable, but is limited to the player that has shot the gun. Animation state is not passed to other players at the moment, and a proper system needs to be built to handle it. This is a possible expansion for the future, however.
 
-### Setup / Configuration
+# Setup / Configuration
 You need to use a model extending from ModelFlash, you can use this template to convert a toolbox-exported model, but you will need to do this step by hand.
 
 ```Java
@@ -68,12 +68,12 @@ To remove muzzle flash when a certain attachment is equipped, add this to your a
 DisableMuzzleFlash true
 ```
 
-### Logic
+## Logic
 
 
-## Particle Based
+# Particle Based
 
-### Logic
+## Logic
 
-### Setup / Configuration
+## Setup / Configuration
 

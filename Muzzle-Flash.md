@@ -70,6 +70,7 @@ DisableMuzzleFlash true
 
 ## Logic
 
+![Logic flow](https://i.ibb.co/p39yQCy/image.png)
 
 # Particle Based
 

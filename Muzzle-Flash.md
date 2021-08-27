@@ -73,8 +73,10 @@ DisableMuzzleFlash true
 ![Logic flow](https://i.ibb.co/Z13vz7q/image.png)
 
 # Particle Based
-
+The particle based muzzle flash system can be visible to all players. The logic for this is much more complex, see the logic diagram before attempting to configure.
 ## Logic
+
+![Logic Flow](https://i.ibb.co/ygc5KgH/image.png)
 
 ## Setup / Configuration
 

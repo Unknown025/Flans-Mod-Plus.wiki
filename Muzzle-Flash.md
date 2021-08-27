@@ -100,8 +100,36 @@ AND
 
 AND
 
-    The player is NOT in first person OR ShowMuzzleFlashParticlesFirstPerson is true (Default = false
+    The player is NOT in first person OR ShowMuzzleFlashParticlesFirstPerson is true (Default = false)
 
 
 ## Setup / Configuration
+
+### Misc
+
+`MuzzleFlashParticle` sets the type of particle to use. `flansmod.muzzleflash` has been developed specifically for this, and will be at full brightness to make it visible in dark areas. Any other particle from (Particle Types)[https://github.com/Unknown025/Flans-Mod-Plus/wiki/Particle-Types] can be used instead.
+
+To change the size of the particles, use `MuzzleFlashParticleSize`.
+
+### Logic
+
+`ShowMuzzleFlahsParticle` is by default set to true. If set to false, no particles will be shown for this gun at all.
+
+`ShowMuzzleFlashParticleFirstPerson` is by default false. If true, the shooter will be able to see muzzle flash particles in first person (provided other conditions shown in logic flow). This is off by default because of the shortcomings described in Positioning.
+
+### Positioning
+
+FM+USE guesses the position of the gun in world space, based on the player's reported rotations. This is NOT accurate, and the particles may appear slightly to the side of where they need to. For this reason, the effect may not look right from either first person, or at close proximity to the shooter.
+
+First, the hand position is calculated. The gun model's `muzzleFlashPoint`, `defaultBarrelFlashPoint` and any attachment's muzzle offset variables will be used. If not, a hardcoded 'default' value will be used.
+
+To alter how these calculations occur, you can set the two values in the gun's config:
+
+`MuzzleFlashParticleShoulderOffset [x,y,z]` will move the position of the player's shoulder joint, moving their arm. X is forward, Y is up and Z is to the side relative to world space. This shouldn't need to be changed.
+
+`MuzzleFlashParticleHandOffset [x,y,z]` will move the position of the particle relative to the gun/arm. X is along the arm, Y is perpendicular to the arm upwards, and Z is to the side. Use this if you want to move the position of the particle relative to the gun.
+
+
+
+
 

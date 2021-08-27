@@ -76,7 +76,20 @@ DisableMuzzleFlash true
 The particle based muzzle flash system can be visible to all players. The logic for this is much more complex, see the logic diagram before attempting to configure.
 ## Logic
 
+The logic flow can be seen in the screenshot below. Only paths that result in a muzzle flash to the current player are shown, any other paths are ignored.
 ![Logic Flow](https://i.ibb.co/ygc5KgH/image.png)
+
+In words:
+
+The shooter will see a muzzle flash if:
+    ShowMuzzleFlashParticles is true (Default)
+AND
+    There is no attached barrel, OR the attached barrel does not disable muzzle flash
+=> Other players will now see the particles. For the shooter to see the particles as well:
+
+    The gun has no set flash model (So no flash model + particles)
+AND
+    The player is NOT in first person OR ShowMuzzleFlashParticlesFirstPerson is true (Default = false
 
 ## Setup / Configuration
 

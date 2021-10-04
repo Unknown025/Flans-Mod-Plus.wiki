@@ -10,9 +10,7 @@ New lift equation `LIFT = coefficient of (lift * ((speed^2)/2)) * wing area) / n
 - Coefficient of lift is the `Lift` config option
 - Wing area is in square meters. You can apply the real world counterpart's for one wing or calculating it by getting the area of the top face of a wing hitbox, then dividing by 16.
 Here is an example of a wing hitbox from a large wing:
-`SetupPart leftWing 90 -27 -4 -119 40 10 108`
-
-The "x" width is 40 and the "z" width is 108 divide each value by 16 to get meters.
+`SetupPart leftWing 90 -27 -4 -119 40 10 108` The "x" width is 40 and the "z" width is 108 divide each value by 16 to get meters.
 X = 2.5 and Z = 6.75. Mutiply to get the area.
 `WingArea` in this case would be 16.875.
 This number will get applied to the lift equation in game.

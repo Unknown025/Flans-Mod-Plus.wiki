@@ -33,11 +33,11 @@ If Thrust/weight is greater than 1, vertical acceleration is possible. At a valu
 Thrust/mass will determine acceleration performance otherwise.
 
 ## High Speed Flight
-Overall speed limit when the new system is enabled is raised from 2.0 to 3.5 or 70 Blocks/sec
+- Overall speed limit when the new system is enabled is raised from 2.0 to 3.5 or 70 Blocks/sec
 `MaxSpeed` will override this however. If `MaxSpeed` is set to 1.5, you cant go faster than 1.5 blocks/tick
 The new system just allows `MaxSpeed` to be set above the old 2.0
 
-`Supersonic` is a config option that determines if a plane is able to go at speeds higher than 2.0 blocks/tick(sound barrier)
+- `Supersonic` is a config option that determines if a plane is able to go at speeds higher than 2.0 blocks/tick(sound barrier)
 If true, plane will have no problems getting above this speed.
 If false and you go faster than this speed, controls will lock up and plane will have a drastic pitch down motion until
 you go slower than 2.0 blocks/tick or you crash. In the real world this is known as "Mach-Tuck"

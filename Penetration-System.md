@@ -1,6 +1,6 @@
 # Guide to bullet penetration
 
-The penetration system is a way to make armour toughness and bullet power more realistic, to make low power bullets relatively useless on vehicles and such.
+The penetration system is a way to make armour toughness and bullet power more realistic, to make low power bullets relatively useless on vehicles and such. To use this system, you must enable it in `flansmod.cfg` using by changing the relevant line to `B:UseNewPenetrationSystem=true`.
 
 Guide values for penetration:
 | Armour | Power to fully penetrate | Power to do full damage |

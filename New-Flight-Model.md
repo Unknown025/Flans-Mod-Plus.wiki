@@ -5,6 +5,8 @@ Major Changes:
 - New Lift Equation
 - Mass implemented for acceleration and lift purposes
 
+Currently not compatible with VTOL mode.
+
 ## Lift
 New lift equation `LIFT = coefficient of (lift * ((speed^2)/2)) * wing area) / number of wings intact`
 - Coefficient of lift is the `Lift` config option

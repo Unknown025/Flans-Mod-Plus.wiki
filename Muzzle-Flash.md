@@ -113,7 +113,7 @@ To change the size of the particles, use `MuzzleFlashParticleSize`.
 
 ### Logic
 
-`ShowMuzzleFlashParticle` is by default set to true. If set to false, no particles will be shown for this gun at all.
+`ShowMuzzleFlashParticle` uses the default value set in `flansmod.cfg`. Any other value will override this. If set to false, no particles will be shown for this gun at all.
 
 `ShowMuzzleFlashParticleFirstPerson` is by default false. If true, the shooter will be able to see muzzle flash particles in first person (provided other conditions shown in logic flow). This is off by default because of the shortcomings described in Positioning.
 

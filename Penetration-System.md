@@ -25,15 +25,22 @@ Vehicle hitboxes by default have a penetration resistance of 5, you can change t
 
 ### Player Armour
 
-The head and body are handled seperately. Their penetration resistance values both add up to one individually by default.
+The head, body and legs+feet are handled separately. Their penetration resistance values add up to one in their group by default.
 
+The default values when armour is not worn is as follows:
+
+Pre 1.52:
 Head (1) = Helmet (1)
-
 Body (1) = Chest (0.5) + Legs (0.35) + Feet (0.15)
+
+Post 1.52 (USE THIS):
+Head (1) = Helmet (1)
+Body (1) = Chest (1)
+Legs+Feet (1) = Legs(0.65) + Boots(0.35)
 
 Vanilla armour will not modify these values, this is an area for future improvement.
 
-For each piece of Flansmod armour you can set the penetration resistance with the `PenetrationResistance` keyword. By default this is 0, so it is reccomended to set your own value. This does not add to the naked/default values, it will set the value instead.
+For each piece of Flansmod armour you can set the penetration resistance with the `PenetrationResistance` keyword. This does not add to the naked/default values, it will set the value instead.
 
 ## Damage infliction
 

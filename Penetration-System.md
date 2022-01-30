@@ -29,12 +29,14 @@ The head, body and legs+feet are handled separately. Their penetration resistanc
 
 The default values when armour is not worn is as follows:
 
-Pre 1.52:
+### Pre 1.52:
+
 Head (1) = Helmet (1)
 
 Body (1) = Chest (0.5) + Legs (0.35) + Feet (0.15)
 
-Post 1.52 (USE THIS):
+### Post 1.52 (USE THIS):
+
 Head (1) = Helmet (1)
 
 Body (1) = Chest (1)

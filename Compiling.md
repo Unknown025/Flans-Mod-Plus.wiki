@@ -1,3 +1,5 @@
+Video link: [https://www.youtube.com/watch?v=Pys1oDJ4G1c](https://www.youtube.com/watch?v=Pys1oDJ4G1c)
+
 1. Download and install Java 8 JDK. You have a few different options:
     * [Oracle JDK](https://www.oracle.com/uk/java/technologies/javase/javase-jdk8-downloads.html)
     * [Adopt OpenJDK](https://adoptopenjdk.net/)

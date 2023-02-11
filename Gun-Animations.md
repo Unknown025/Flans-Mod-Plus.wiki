@@ -1,6 +1,6 @@
 ##UNRELEASED
 
-**## Sprint stance overhaul:**
+## Sprint stance overhaul:
 
 Added 2 new settings to flansmod.cfg
 

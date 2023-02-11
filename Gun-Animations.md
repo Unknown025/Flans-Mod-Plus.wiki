@@ -1,13 +1,13 @@
 ##UNRELEASED
 
-**# Sprint stance overhaul:**
+**## Sprint stance overhaul:**
 
-## Added 2 new settings to flansmod.cfg
+Added 2 new settings to flansmod.cfg
 
 - **enableWeaponSprintStance** - Applies a default stance to all weapons, no setup required (default on/true)
 - **enableRandomSprintStace** - Applies a seeded random stance within hard-coded bounds to all weapons (default off/false)
 
-## Deprecated 2 settings and added 2 new settings to gun config
+Deprecated 2 settings and added 2 new settings to gun config
 
 Existing variables **stanceTranslate** and **stanceRotate** have been deprecated and will no longer be applied to avoid stuff getting really broken with this change. **sprintStanceTranslate** and **sprintStanceRotate** should now be used to apply a custom animation.
 

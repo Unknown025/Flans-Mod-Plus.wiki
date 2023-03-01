@@ -17,6 +17,35 @@ When a bullet is fired, it is given a penetration value equal to the value set w
 
 Each thing the bullet passes through will take away its penetration resistance value from the bullets penetration value. When the bullet has 0 or less penetration, it will stop.
 
+## Penetration Damage Effects
+
+The mod differentiates between four cases where penetration loss can affect damage:
+1. When the bullet penetrates a player (PlayerPenetrationDamageEffect)
+2. When the bullet penetrates an entity (EntityPenetrationDamageEffect)
+3. When the bullet penetrates a block (BlockPenetrationDamageEffect)
+4. When the bullet loses penetration due to penetration decay (PenetrationDecayDamageEffect)
+
+All modifiers work the same way in regards to their respective fields. The following example therefore applies to all damage modifiers equally.
+In this example, the 'BlockPenetrationDamageEffect' is used.
+
+A bullet (penetration = 2) hits a penetrable block (hardness = 1) and its penetration is reduced by the hardness value of 1. That is a reduction of 50%. 
+
+- Scenario 1: BlockPenetrationDamageEffect = 0:
+Damage will not be reduced
+- Scenario 2: BlockPenetrationDamageEffect = 1:
+Damage will be reduced by those 50% that the bullet lost in penetration
+- Scenario 3: BlockPenetrationDamageEffect = 0.3:
+Those 50% penetration loss are now multiplied by 0.3 which results in a total damage loss of 15%
+
+**Damage drop-off after multiple penetrations:**
+
+In this example a bullet (penetration = 2) first hits a glass block (hardness = 0.5) and then a player (hardness = 1). This is a penetration reduction of 75%. In this example: BlockPenetrationDamageEffect = 1 and PlayerPenetrationDamageEffect = 0.4
+
+- Reduction from glass = HARDNESS/TOTAL_PENETRAION * BlockPenetrationDamageEffect = 0.5/2 * 1 = 25%
+- Reduction from player = PLAYER_HARDNESS/TOTAL_PENETRAION * PlayerPenetrationDamageEffect = 1/2 * 0.4 = 20%
+
+The damage of the bullet will therefore be reduced by 45% in this example 
+
 ## Armour
 
 ### Vehicles

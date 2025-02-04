@@ -1,5 +1,8 @@
 This example file extends the wavefront obj loading capabilities of FlansMod to recalculate normals from the model vertices, and locate models inside of content packs. This should work on any version of FlansMod, though I have not yet tested outside of FMUSE - any issues please let me know in Discord.
 
+The `addObj` method will look through every folder in the `Flan` directory and check if the obj filename you have supplied is in their `objModels` subfolder. Note that .jar or .zip folders aren't currently supported.
+![image](https://github.com/user-attachments/assets/0e7e0dd2-725f-4f12-b957-86761895e690)
+
 ```Java
 // Package for your model, pre-1.12 format packs may use com.flansmod.client.model.modernweapons instead
 // This should correspond to the folder path your model is in.
@@ -137,7 +140,7 @@ public class ModelChair extends ModelPlane
 }
 ```
 
-In order to use this yourself, you need to create a skeleton file:
+# Example file
 
 ```Java
 // Change this to your package name, e.g. com.flansmod.client.model.mw
@@ -263,6 +266,3 @@ public class ModelYOURMODELNAME extends ModelPlane
     }
 }
 ```
-
-The `addObj` method will look through every folder in the `Flan` directory and check if the obj filename you have supplied is in their `objModels` subfolder. Note that .jar or .zip folders aren't currently supported.
-![image](https://github.com/user-attachments/assets/0e7e0dd2-725f-4f12-b957-86761895e690)
